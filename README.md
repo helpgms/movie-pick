@@ -1,32 +1,34 @@
-# React + TypeScript + Vite
+# 🎬 MOVIE PICK
 
-This template provides a minimal setup to get React working in Vite with HMR and some Oxlint rules.
+React와 TypeScript를 활용하여 제작한 영화 소개 웹페이지입니다.
 
-Currently, two official plugins are available:
+메인 영화의 기본 정보, 줄거리, 출연진, 관객 리뷰와 추천 영화를 확인할 수 있는 정적 웹페이지로, 컴포넌트 분리와 데이터 타입 설계, Tailwind CSS 활용을 복습하기 위해 제작하였습니다.
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Oxc](https://oxc.rs)
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/)
+## 📌 주요 기능
 
-## React Compiler
+- 영화 기본 정보 및 상영 상태 표시
+- 영화 줄거리 및 출연진 소개
+- 관객 리뷰 및 평균 평점 표시
+- 추천 영화 목록
+- 모바일 및 PC 반응형 디자인
 
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
+## 🛠️ Tech Stack
 
-## Expanding the Oxlint configuration
+- React
+- TypeScript
+- Vite
+- Tailwind CSS
 
-If you are developing a production application, we recommend enabling type-aware lint rules by installing `tsrs` and editing `.oxlintrc.json`:
+## 🚀 실행 방법
 
-```json
-{
-  "$schema": "./node_modules/oxlint/configuration_schema.json",
-  "plugins": ["react", "typescript", "oxc"],
-  "options": {
-    "typeAware": true
-  },
-  "rules": {
-    "react/rules-of-hooks": "error",
-    "react/only-export-components": ["warn", { "allowConstantExport": true }]
-  }
-}
+```bash
+npm install
+npm run dev
 ```
 
-See the [Oxlint rules documentation](https://oxc.rs/docs/guide/usage/linter/rules) for the full list of rules and categories.
+## 📚 학습 목표
+
+- TypeScript를 활용한 데이터 타입 설계
+- React 컴포넌트 분리 및 Props 활용
+- Tailwind CSS를 활용한 화면 구성
+- 배열 데이터 처리 및 화면 렌더링
