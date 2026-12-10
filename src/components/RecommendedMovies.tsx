@@ -1,4 +1,4 @@
-import type { MovieList } from "../types";
+import type { MovieList } from "../type";
 
 type Props = {
   movies: MovieList[];
