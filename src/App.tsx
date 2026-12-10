@@ -8,7 +8,6 @@ import type { MovieList } from "./type";
 
 import { movies, reviews } from "./data/movies";
 import { useEffect, useState } from "react";
-import type { from } from "node:stream/iter";
 
 export default function App() {
   // 서버로 부터 메뉴 로딩
