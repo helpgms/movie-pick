@@ -31,7 +31,7 @@ export default function ReviewList({ reviews }: Props) {
             <p className="text-slate-300 mt-3">{review.comment}</p>
 
             <p className="text-slate-500 text-xs mt-3">
-              {review.date.toLocaleDateString("ko-KR")}
+              new Date(review.date).toLocaleDateString()
             </p>
           </div>
         ))}

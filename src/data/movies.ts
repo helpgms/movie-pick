@@ -12,6 +12,7 @@ export const movies: MovieList[] = [
       { id: 3, name: "크림슨 햄스워스", role: "토르" },
     ],
     status: "상영 중",
+    poster: "/images/avengers.jpg",
   },
   {
     id: 2,
@@ -24,6 +25,7 @@ export const movies: MovieList[] = [
       { id: 1, name: "토비 매과이어", role: "스파이더 맨2" },
     ],
     status: "상영 중",
+    poster: "/images/spiderman.jpg",
   },
 
   {
@@ -37,6 +39,7 @@ export const movies: MovieList[] = [
       { id: 1, name: "진선규", role: "마형사" },
     ],
     status: "상영 종료",
+    poster: "/images/hardjobs.jpg",
   },
   {
     id: 4,
@@ -49,6 +52,7 @@ export const movies: MovieList[] = [
       { id: 1, name: "빌 나이", role: "팀 아빠" },
     ],
     status: "개봉 예정",
+    poster: "/images/abouttime.jpg",
   },
 ];
 

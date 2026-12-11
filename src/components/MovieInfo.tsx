@@ -9,9 +9,11 @@ export default function MovieInfo({ movie }: Props) {
     <section className="max-w-6xl mx-auto px-6 py-10">
       <div className="flex flex-col md:flex-row items-center gap-8">
         {/* 영화 포스터 */}
-        <div className="w-48 h-72 shrink-0 bg-linear-to-br from-indigo-600 to-purple-900 rounded-xl flex items-end p-4">
-          <span className="text-white font-bold">{movie.name}</span>
-        </div>
+        <img
+          src={movie.poster}
+          alt={movie.name}
+          className="w-48 aspect-[2/3] object-cover rounded-lg"
+        />
 
         {/* 영화 정보 */}
         <div className="flex flex-col gap-3">

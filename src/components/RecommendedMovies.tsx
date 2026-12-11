@@ -12,32 +12,23 @@ export default function RecommendedMovies({ movies }: Props) {
       </h2>
 
       <div className="grid grid-cols-1 md:grid-cols-3 gap-4">
-        {/* 스파이더맨 */}
-        <div className="bg-slate-800 rounded-xl overflow-hidden">
-          <div className="h-32 bg-linear-to-br from-cyan-500 to-teal-700" />
-          <div className="p-4">
-            <h3 className="font-bold">{movies[0].name}</h3>
-            <p className="text-slate-400 text-sm">{movies[0].genre}</p>
-          </div>
-        </div>
+        {movies.map((movie) => (
+          <div
+            key={movie.id}
+            className="bg-slate-800 rounded-xl overflow-hidden"
+          >
+            <img
+              src={movie.poster}
+              alt={movie.name}
+              className="w-full h-64 object-contain"
+            />
 
-        {/* 극한직업 */}
-        <div className="bg-slate-800 rounded-xl overflow-hidden">
-          <div className="h-32 bg-linear-to-br from-red-500 to-orange-700" />
-          <div className="p-4">
-            <h3 className="font-bold">{movies[1].name}</h3>
-            <p className="text-slate-400 text-sm">{movies[1].genre}</p>
+            <div className="p-4">
+              <h3 className="font-bold">{movie.name}</h3>
+              <p className="text-slate-400 text-sm">{movie.genre}</p>
+            </div>
           </div>
-        </div>
-
-        {/* 어바웃 타임 */}
-        <div className="bg-slate-800 rounded-xl overflow-hidden">
-          <div className="h-32 bg-linear-to-br from-yellow-400 to-pink-600" />
-          <div className="p-4">
-            <h3 className="font-bold">{movies[2].name}</h3>
-            <p className="text-slate-400 text-sm">{movies[2].genre}</p>
-          </div>
-        </div>
+        ))}
       </div>
     </section>
   );
